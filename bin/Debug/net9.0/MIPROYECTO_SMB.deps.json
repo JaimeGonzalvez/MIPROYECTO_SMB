@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "MIPROYECTO_SMB/1.0.0": {
+        "runtime": {
+          "MIPROYECTO_SMB.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "MIPROYECTO_SMB/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
